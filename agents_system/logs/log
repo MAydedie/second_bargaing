@@ -1,0 +1,64 @@
+2025-10-01 11:01:45,241 - agent.DispatchAgent - INFO - base_agent.py:__init__:22 - Initialized agent: DispatchAgent
+2025-10-01 11:01:48,996 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:01:49,035 - agent.FillAgent - INFO - base_agent.py:__init__:22 - Initialized agent: FillAgent
+2025-10-01 11:01:52,825 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:01:52,843 - agent.SaveAgent - INFO - base_agent.py:__init__:22 - Initialized agent: SaveAgent
+2025-10-01 11:01:56,445 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:01:56,468 - agent.status_confirmation_Agent - INFO - base_agent.py:__init__:22 - Initialized agent: status_confirmation_Agent
+2025-10-01 11:02:00,834 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:00,910 - agent.GlobalQAAgent - INFO - base_agent.py:__init__:22 - Initialized agent: GlobalQAAgent
+2025-10-01 11:02:05,279 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:05,307 - models.doubao - INFO - second_bargaining_service.py:__init__:50 - Initialized SecondBargainingService
+2025-10-01 11:02:05,398 - agent.DispatchAgent - INFO - base_agent.py:__init__:22 - Initialized agent: DispatchAgent
+2025-10-01 11:02:09,732 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:09,773 - agent.FillAgent - INFO - base_agent.py:__init__:22 - Initialized agent: FillAgent
+2025-10-01 11:02:14,356 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:14,382 - agent.SaveAgent - INFO - base_agent.py:__init__:22 - Initialized agent: SaveAgent
+2025-10-01 11:02:19,183 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:19,227 - agent.GlobalQAAgent - INFO - base_agent.py:__init__:22 - Initialized agent: GlobalQAAgent
+2025-10-01 11:02:23,885 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:23,903 - models.doubao - INFO - unified_service.py:__init__:56 - Initialized UnifiedService
+2025-10-01 11:02:23,960 - core.registry - INFO - registry.py:__init__:22 - Initialized AgentRegistry
+2025-10-01 11:02:23,966 - agent.DispatchAgent - INFO - base_agent.py:__init__:22 - Initialized agent: DispatchAgent
+2025-10-01 11:02:27,922 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:27,927 - agent.FillAgent - INFO - base_agent.py:__init__:22 - Initialized agent: FillAgent
+2025-10-01 11:02:31,954 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:31,958 - agent.SaveAgent - INFO - base_agent.py:__init__:22 - Initialized agent: SaveAgent
+2025-10-01 11:02:36,431 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:36,435 - agent.status_confirmation_Agent - INFO - base_agent.py:__init__:22 - Initialized agent: status_confirmation_Agent
+2025-10-01 11:02:40,328 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:40,362 - agent.ConversationProcessorAgent - INFO - base_agent.py:__init__:22 - Initialized agent: ConversationProcessorAgent
+2025-10-01 11:02:43,931 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:43,947 - agent.RebateIdentificationAgent - INFO - base_agent.py:__init__:22 - Initialized agent: RebateIdentificationAgent
+2025-10-01 11:02:47,799 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:47,812 - core.registry - INFO - registry.py:register:36 - Registered agent: dispatch_agent
+2025-10-01 11:02:47,815 - core.registry - INFO - registry.py:register:36 - Registered agent: fill_agent
+2025-10-01 11:02:47,819 - core.registry - INFO - registry.py:register:36 - Registered agent: save_agent
+2025-10-01 11:02:47,823 - core.registry - INFO - registry.py:register:36 - Registered agent: status_agent
+2025-10-01 11:02:47,828 - core.registry - INFO - registry.py:register:36 - Registered agent: conversation_processor_agent
+2025-10-01 11:02:47,831 - core.registry - INFO - registry.py:register:36 - Registered agent: rebate_identification_agent
+2025-10-01 11:02:47,959 - __main__ - INFO - main.py:<module>:84 - Starting Agents System
+2025-10-01 11:02:48,157 - agent.DispatchAgent - INFO - base_agent.py:__init__:22 - Initialized agent: DispatchAgent
+2025-10-01 11:02:52,918 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:52,965 - agent.FillAgent - INFO - base_agent.py:__init__:22 - Initialized agent: FillAgent
+2025-10-01 11:02:57,542 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:02:57,583 - agent.SaveAgent - INFO - base_agent.py:__init__:22 - Initialized agent: SaveAgent
+2025-10-01 11:03:01,460 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:03:01,492 - agent.status_confirmation_Agent - INFO - base_agent.py:__init__:22 - Initialized agent: status_confirmation_Agent
+2025-10-01 11:03:05,178 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:03:05,210 - agent.ConversationProcessorAgent - INFO - base_agent.py:__init__:22 - Initialized agent: ConversationProcessorAgent
+2025-10-01 11:03:08,837 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:03:08,860 - agent.RebateIdentificationAgent - INFO - base_agent.py:__init__:22 - Initialized agent: RebateIdentificationAgent
+2025-10-01 11:03:13,671 - models.doubao - INFO - doubao.py:__init__:28 - Initialized DoubaoModel with model: doubao-1-5-pro-32k-250115
+2025-10-01 11:03:13,738 - core.registry - WARNING - registry.py:register:33 - Agent dispatch_agent is already registered, overwriting...
+2025-10-01 11:03:13,762 - core.registry - INFO - registry.py:register:36 - Registered agent: dispatch_agent
+2025-10-01 11:03:13,784 - core.registry - WARNING - registry.py:register:33 - Agent fill_agent is already registered, overwriting...
+2025-10-01 11:03:13,811 - core.registry - INFO - registry.py:register:36 - Registered agent: fill_agent
+2025-10-01 11:03:13,834 - core.registry - WARNING - registry.py:register:33 - Agent save_agent is already registered, overwriting...
+2025-10-01 11:03:13,859 - core.registry - INFO - registry.py:register:36 - Registered agent: save_agent
+2025-10-01 11:03:13,881 - core.registry - WARNING - registry.py:register:33 - Agent status_agent is already registered, overwriting...
+2025-10-01 11:03:13,911 - core.registry - INFO - registry.py:register:36 - Registered agent: status_agent
+2025-10-01 11:03:13,945 - core.registry - WARNING - registry.py:register:33 - Agent conversation_processor_agent is already registered, overwriting...
+2025-10-01 11:03:13,995 - core.registry - INFO - registry.py:register:36 - Registered agent: conversation_processor_agent
+2025-10-01 11:03:14,051 - core.registry - WARNING - registry.py:register:33 - Agent rebate_identification_agent is already registered, overwriting...
+2025-10-01 11:03:14,135 - core.registry - INFO - registry.py:register:36 - Registered agent: rebate_identification_agent
